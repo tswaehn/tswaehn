@@ -1,7 +1,8 @@
-
+```
   ┌──────────┐
   │  > me_   │
   └──────────┘
+```
 
 **Systems & Software Engineer | Zephyr Maintainer**
 

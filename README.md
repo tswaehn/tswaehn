@@ -1,7 +1,5 @@
 ```
-  ┌──────────┐
-  │  > me_   │
-  └──────────┘
+                      ..::Sven Ginka::..
 ```
 
 **Systems & Software Engineer | Zephyr Maintainer**
